@@ -23,6 +23,7 @@ Multi-fidelity engineering optimization: a Gaussian-process surrogate screens la
 `Solver DOE → GP surrogate → Virtual candidates → Informative batch → Solver verification → Update`
 
 **Selected work**
+- [pdf-to-chatbot](https://github.com/El-Castellano/pdf-to-chatbot) — local-first PDF → Markdown → RAG chatbot with page-cited answers and optional voice.
 - [agent-course](https://github.com/El-Castellano/agent-course) — a course on building with AI agents ([live site](https://el-castellano.github.io/agent-course/))
 - [AI-intro-course](https://github.com/El-Castellano/AI-intro-course) — professional uses of AI, as a web course ([live site](https://el-castellano.github.io/AI-intro-course/))
 - [The-Other-Garage](https://github.com/El-Castellano/The-Other-Garage) — motorsport design project ideas & build logs: aero, vehicle dynamics, structures, thermal ([live site](https://el-castellano.github.io/The-Other-Garage/))
