@@ -10,6 +10,18 @@ Aerospace engineering student at K. N. Toosi University of Technology, building 
 - 🐍 Python / MATLAB — engineering computation, data pipelines, simulation tooling
 - 📐 CAD — SolidWorks part & assembly design
 
+## Agent architectures I deploy
+
+### Local Governor, Hosted Hands
+Privacy-governed CAD agents: a local multimodal model plans and reviews, a hosted model proposes actions, and a local MCP gateway enforces tool allowlists, argument limits, redaction, approvals, and audit logging before anything reaches CAD.
+
+`Private brief → Local governor → MCP gateway → Hosted executor → CAD`
+
+### Surrogate-in-the-Loop Design Optimization
+Multi-fidelity engineering optimization: a Gaussian-process surrogate screens large candidate pools cheaply, while small batches chosen for expected improvement, uncertainty, and diversity are verified with the professional solver.
+
+`Solver DOE → GP surrogate → Virtual candidates → Informative batch → Solver verification → Update`
+
 **Selected work**
 - [agent-course](https://github.com/El-Castellano/agent-course) — a course on building with AI agents ([live site](https://el-castellano.github.io/agent-course/))
 - [AI-intro-course](https://github.com/El-Castellano/AI-intro-course) — professional uses of AI, as a web course ([live site](https://el-castellano.github.io/AI-intro-course/))
